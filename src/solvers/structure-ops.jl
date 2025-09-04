@@ -200,6 +200,8 @@ function update!(
     return false # indicate no changes
 end
 
+# Compliant Section
+
 struct SpringedMembraneOps{L1,L2,L3} <: StructureOps
     M::Matrix{Float64}
     K::Matrix{Float64}
